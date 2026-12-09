@@ -15,7 +15,10 @@ import time
 
 sys.path.insert(0, ".")
 
+from core.console import setup_console
 from core import knob_flip as KF
+
+setup_console()
 
 FAILED = []
 

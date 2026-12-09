@@ -409,4 +409,7 @@ def selftest():
 
 if __name__ == "__main__":
     import sys
+    from core.console import setup_console
+
+    setup_console()
     sys.exit(0 if selftest() else 1)

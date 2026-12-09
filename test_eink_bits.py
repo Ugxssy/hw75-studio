@@ -16,6 +16,12 @@
 """
 import sys
 
+sys.path.insert(0, ".")
+
+from core.console import setup_console
+
+setup_console()
+
 from PIL import Image, ImageDraw
 
 from core import eink as E

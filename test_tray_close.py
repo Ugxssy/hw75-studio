@@ -12,6 +12,12 @@ import subprocess
 import sys
 import time
 
+sys.path.insert(0, ".")
+
+from core.console import setup_console
+
+setup_console()
+
 from ctypes import wintypes
 
 user32 = ctypes.windll.user32

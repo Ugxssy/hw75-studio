@@ -11,6 +11,12 @@ jobs:
     name: 语法与离线单元测试
     runs-on: windows-latest
 
+    env:
+      # Windows runner 的控制台默认是 cp1252，中文输出会抛 UnicodeEncodeError。
+      # 各入口已通过 core.console.setup_console() 兜底，这里再显式指定一次。
+      PYTHONIOENCODING: utf-8
+      PYTHONUTF8: "1"
+
     steps:
       - name: 检出仓库
         uses: actions/checkout@v4

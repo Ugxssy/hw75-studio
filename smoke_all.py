@@ -3,6 +3,12 @@
 import sys
 import traceback
 
+sys.path.insert(0, ".")
+
+from core.console import setup_console
+
+setup_console()
+
 import tkinter as tk
 
 errors = []
