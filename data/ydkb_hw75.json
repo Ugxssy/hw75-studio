@@ -1,0 +1,774 @@
+{
+ "keymap_values": {
+  "0": "未设置",
+  "1": "层1的状态为开启时，亮起此灯\">Layer 1",
+  "2": "层2的状态为开启时，亮起此灯\">Layer 2",
+  "3": "层3的状态为开启时，亮起此灯\">Layer 3",
+  "4": "层4的状态为开启时，亮起此灯\">Layer 4",
+  "5": "层5的状态为开启时，亮起此灯\">Layer 5",
+  "6": "层6的状态为开启时，亮起此灯\">Layer 6",
+  "7": "层7的状态为开启时，亮起此灯\">Layer 7",
+  "9": "层1时，亮起此灯\">Default Layer 1",
+  "10": "层2时，亮起此灯\">Default Layer 2",
+  "11": "层3时，亮起此灯\">Default Layer 3",
+  "12": "层4时，亮起此灯\">Default Layer 4",
+  "13": "层5时，亮起此灯\">Default Layer 5",
+  "14": "层6时，亮起此灯\">Default Layer 6",
+  "15": "层7时，亮起此灯\">Default Layer 7",
+  "16": "Num Lock",
+  "17": "Caps Lock",
+  "18": "Scroll Lock",
+  "20": "接蓝牙模块",
+  "21": "Win Lock",
+  "22": "工作模式",
+  "30": "WS2812 RGB",
+  "224": "Default(5)",
+  "225": "AP_LV1(Light)",
+  "226": "AP_LV2",
+  "227": "AP_LV3",
+  "228": "AP_LV4",
+  "229": "AP_LV5",
+  "230": "AP_LV6",
+  "231": "AP_LV7(Heavy)",
+  "254": "启用",
+  "255": "禁用"
+ },
+ "physical_keys": [
+  {
+   "label": "Esc",
+   "row": 0,
+   "col": 0,
+   "w": 100,
+   "cls": "mykeycap3"
+  },
+  {
+   "label": "F1",
+   "row": 0,
+   "col": 200,
+   "w": 100,
+   "cls": "mykeycap1 col200"
+  },
+  {
+   "label": "F2",
+   "row": 0,
+   "col": 300,
+   "w": 100,
+   "cls": "mykeycap1 col300"
+  },
+  {
+   "label": "F3",
+   "row": 0,
+   "col": 400,
+   "w": 100,
+   "cls": "mykeycap1 col400"
+  },
+  {
+   "label": "F4",
+   "row": 0,
+   "col": 500,
+   "w": 100,
+   "cls": "mykeycap1 col500"
+  },
+  {
+   "label": "F5",
+   "row": 0,
+   "col": 650,
+   "w": 100,
+   "cls": "mykeycap2 col650"
+  },
+  {
+   "label": "F6",
+   "row": 0,
+   "col": 750,
+   "w": 100,
+   "cls": "mykeycap2 col750"
+  },
+  {
+   "label": "F7",
+   "row": 0,
+   "col": 850,
+   "w": 100,
+   "cls": "mykeycap2 col850"
+  },
+  {
+   "label": "F8",
+   "row": 0,
+   "col": 950,
+   "w": 100,
+   "cls": "mykeycap2 col950"
+  },
+  {
+   "label": "F9",
+   "row": 0,
+   "col": 1100,
+   "w": 100,
+   "cls": "mykeycap1 col1100"
+  },
+  {
+   "label": "F10",
+   "row": 0,
+   "col": 1200,
+   "w": 100,
+   "cls": "mykeycap1 col1200"
+  },
+  {
+   "label": "F11",
+   "row": 0,
+   "col": 1300,
+   "w": 100,
+   "cls": "mykeycap1 col1300"
+  },
+  {
+   "label": "F12",
+   "row": 0,
+   "col": 1400,
+   "w": 100,
+   "cls": "mykeycap1 col1400"
+  },
+  {
+   "label": "Delete",
+   "row": 0,
+   "col": 1550,
+   "w": 100,
+   "cls": "mykeycap2 led1 suden col1550"
+  },
+  {
+   "label": "`",
+   "row": 125,
+   "col": 0,
+   "w": 100,
+   "cls": "mykeycap1 row125"
+  },
+  {
+   "label": "1",
+   "row": 125,
+   "col": 100,
+   "w": 100,
+   "cls": "mykeycap1 row125 col100"
+  },
+  {
+   "label": "2",
+   "row": 125,
+   "col": 200,
+   "w": 100,
+   "cls": "mykeycap1 row125 col200"
+  },
+  {
+   "label": "3",
+   "row": 125,
+   "col": 300,
+   "w": 100,
+   "cls": "mykeycap1 row125 col300"
+  },
+  {
+   "label": "4",
+   "row": 125,
+   "col": 400,
+   "w": 100,
+   "cls": "mykeycap1 row125 col400"
+  },
+  {
+   "label": "5",
+   "row": 125,
+   "col": 500,
+   "w": 100,
+   "cls": "mykeycap1 row125 col500"
+  },
+  {
+   "label": "6",
+   "row": 125,
+   "col": 600,
+   "w": 100,
+   "cls": "mykeycap1 row125 col600"
+  },
+  {
+   "label": "7",
+   "row": 125,
+   "col": 700,
+   "w": 100,
+   "cls": "mykeycap1 row125 col700"
+  },
+  {
+   "label": "8",
+   "row": 125,
+   "col": 800,
+   "w": 100,
+   "cls": "mykeycap1 row125 col800"
+  },
+  {
+   "label": "9",
+   "row": 125,
+   "col": 900,
+   "w": 100,
+   "cls": "mykeycap1 row125 col900"
+  },
+  {
+   "label": "0",
+   "row": 125,
+   "col": 1000,
+   "w": 100,
+   "cls": "mykeycap1 row125 col1000"
+  },
+  {
+   "label": "-",
+   "row": 125,
+   "col": 1100,
+   "w": 100,
+   "cls": "mykeycap1 row125 col1100"
+  },
+  {
+   "label": "=",
+   "row": 125,
+   "col": 1200,
+   "w": 100,
+   "cls": "mykeycap1 row125 col1200"
+  },
+  {
+   "label": "BS",
+   "row": 125,
+   "col": 1300,
+   "w": 200,
+   "cls": "mykeycap2 w200 row125 col1300"
+  },
+  {
+   "label": "Home",
+   "row": 125,
+   "col": 1550,
+   "w": 100,
+   "cls": "mykeycap2 row125 col1550"
+  },
+  {
+   "label": "Tab",
+   "row": 225,
+   "col": 0,
+   "w": 150,
+   "cls": "mykeycap2 w150 row225"
+  },
+  {
+   "label": "Q",
+   "row": 225,
+   "col": 150,
+   "w": 100,
+   "cls": "mykeycap1 row225 col150"
+  },
+  {
+   "label": "W",
+   "row": 225,
+   "col": 250,
+   "w": 100,
+   "cls": "mykeycap1 row225 col250"
+  },
+  {
+   "label": "E",
+   "row": 225,
+   "col": 350,
+   "w": 100,
+   "cls": "mykeycap1 row225 col350"
+  },
+  {
+   "label": "R",
+   "row": 225,
+   "col": 450,
+   "w": 100,
+   "cls": "mykeycap1 row225 col450"
+  },
+  {
+   "label": "T",
+   "row": 225,
+   "col": 550,
+   "w": 100,
+   "cls": "mykeycap1 row225 col550"
+  },
+  {
+   "label": "Y",
+   "row": 225,
+   "col": 650,
+   "w": 100,
+   "cls": "mykeycap1 row225 col650"
+  },
+  {
+   "label": "U",
+   "row": 225,
+   "col": 750,
+   "w": 100,
+   "cls": "mykeycap1 row225 col750"
+  },
+  {
+   "label": "I",
+   "row": 225,
+   "col": 850,
+   "w": 100,
+   "cls": "mykeycap1 row225 col850"
+  },
+  {
+   "label": "O",
+   "row": 225,
+   "col": 950,
+   "w": 100,
+   "cls": "mykeycap1 row225 col950"
+  },
+  {
+   "label": "P",
+   "row": 225,
+   "col": 1050,
+   "w": 100,
+   "cls": "mykeycap1 row225 col1050"
+  },
+  {
+   "label": "[",
+   "row": 225,
+   "col": 1150,
+   "w": 100,
+   "cls": "mykeycap1 row225 col1150"
+  },
+  {
+   "label": "]",
+   "row": 225,
+   "col": 1250,
+   "w": 100,
+   "cls": "mykeycap1 row225 col1250"
+  },
+  {
+   "label": "PgUp",
+   "row": 225,
+   "col": 1550,
+   "w": 100,
+   "cls": "mykeycap2 row225 col1550"
+  },
+  {
+   "label": "Capslock",
+   "row": 325,
+   "col": 0,
+   "w": 175,
+   "cls": "mykeycap2 led0 suden w175 row325"
+  },
+  {
+   "label": "A",
+   "row": 325,
+   "col": 175,
+   "w": 100,
+   "cls": "mykeycap1 row325 col175"
+  },
+  {
+   "label": "S",
+   "row": 325,
+   "col": 275,
+   "w": 100,
+   "cls": "mykeycap1 row325 col275"
+  },
+  {
+   "label": "D",
+   "row": 325,
+   "col": 375,
+   "w": 100,
+   "cls": "mykeycap1 row325 col375"
+  },
+  {
+   "label": "F",
+   "row": 325,
+   "col": 475,
+   "w": 100,
+   "cls": "mykeycap1 homing row325 col475"
+  },
+  {
+   "label": "G",
+   "row": 325,
+   "col": 575,
+   "w": 100,
+   "cls": "mykeycap1 row325 col575"
+  },
+  {
+   "label": "H",
+   "row": 325,
+   "col": 675,
+   "w": 100,
+   "cls": "mykeycap1 row325 col675"
+  },
+  {
+   "label": "J",
+   "row": 325,
+   "col": 775,
+   "w": 100,
+   "cls": "mykeycap1 homing row325 col775"
+  },
+  {
+   "label": "K",
+   "row": 325,
+   "col": 875,
+   "w": 100,
+   "cls": "mykeycap1 row325 col875"
+  },
+  {
+   "label": "L",
+   "row": 325,
+   "col": 975,
+   "w": 100,
+   "cls": "mykeycap1 row325 col975"
+  },
+  {
+   "label": ";",
+   "row": 325,
+   "col": 1075,
+   "w": 100,
+   "cls": "mykeycap1 row325 col1075"
+  },
+  {
+   "label": "'",
+   "row": 325,
+   "col": 1175,
+   "w": 100,
+   "cls": "mykeycap1 row325 col1175"
+  },
+  {
+   "label": "\\",
+   "row": 225,
+   "col": 1350,
+   "w": 150,
+   "cls": "mykeycap1 w150 row225 col1350"
+  },
+  {
+   "label": "Enter",
+   "row": 325,
+   "col": 1275,
+   "w": 225,
+   "cls": "mykeycap3 w225 row325 col1275"
+  },
+  {
+   "label": "PgDn",
+   "row": 325,
+   "col": 1550,
+   "w": 100,
+   "cls": "mykeycap2 row325 col1550"
+  },
+  {
+   "label": "Shift",
+   "row": 425,
+   "col": 0,
+   "w": 225,
+   "cls": "mykeycap2 w225 row425"
+  },
+  {
+   "label": "Z",
+   "row": 425,
+   "col": 225,
+   "w": 100,
+   "cls": "mykeycap1 row425 col225"
+  },
+  {
+   "label": "X",
+   "row": 425,
+   "col": 325,
+   "w": 100,
+   "cls": "mykeycap1 row425 col325"
+  },
+  {
+   "label": "C",
+   "row": 425,
+   "col": 425,
+   "w": 100,
+   "cls": "mykeycap1 row425 col425"
+  },
+  {
+   "label": "V",
+   "row": 425,
+   "col": 525,
+   "w": 100,
+   "cls": "mykeycap1 row425 col525"
+  },
+  {
+   "label": "B",
+   "row": 425,
+   "col": 625,
+   "w": 100,
+   "cls": "mykeycap1 row425 col625"
+  },
+  {
+   "label": "N",
+   "row": 425,
+   "col": 725,
+   "w": 100,
+   "cls": "mykeycap1 row425 col725"
+  },
+  {
+   "label": "M",
+   "row": 425,
+   "col": 825,
+   "w": 100,
+   "cls": "mykeycap1 row425 col825"
+  },
+  {
+   "label": ",",
+   "row": 425,
+   "col": 925,
+   "w": 100,
+   "cls": "mykeycap1 row425 col925"
+  },
+  {
+   "label": ".",
+   "row": 425,
+   "col": 1025,
+   "w": 100,
+   "cls": "mykeycap1 row425 col1025"
+  },
+  {
+   "label": "/",
+   "row": 425,
+   "col": 1125,
+   "w": 100,
+   "cls": "mykeycap1 row425 col1125"
+  },
+  {
+   "label": "RShift",
+   "row": 425,
+   "col": 1225,
+   "w": 175,
+   "cls": "mykeycap2 w175 row425 col1225"
+  },
+  {
+   "label": "Up",
+   "row": 450,
+   "col": 1425,
+   "w": 100,
+   "cls": "mykeycap2 row450 col1425"
+  },
+  {
+   "label": "End",
+   "row": 425,
+   "col": 1550,
+   "w": 100,
+   "cls": "mykeycap2 row425 col1550"
+  },
+  {
+   "label": "Ctrl",
+   "row": 525,
+   "col": 0,
+   "w": 125,
+   "cls": "mykeycap2 w125 row525"
+  },
+  {
+   "label": "Win",
+   "row": 525,
+   "col": 125,
+   "w": 125,
+   "cls": "mykeycap2 w125 row525 col125"
+  },
+  {
+   "label": "Alt",
+   "row": 525,
+   "col": 250,
+   "w": 125,
+   "cls": "mykeycap2 w125 row525 col250"
+  },
+  {
+   "label": "Space",
+   "row": 525,
+   "col": 375,
+   "w": 625,
+   "cls": "mykeycap1 w625 space row525 col375"
+  },
+  {
+   "label": "RAlt",
+   "row": 525,
+   "col": 1000,
+   "w": 100,
+   "cls": "mykeycap2 row525 col1000"
+  },
+  {
+   "label": "RWin",
+   "row": 525,
+   "col": 1100,
+   "w": 100,
+   "cls": "mykeycap2 row525 col1100 bl-key"
+  },
+  {
+   "label": "RCtrl",
+   "row": 525,
+   "col": 1200,
+   "w": 100,
+   "cls": "mykeycap2 row525 col1200"
+  },
+  {
+   "label": "Left",
+   "row": 550,
+   "col": 1325,
+   "w": 100,
+   "cls": "mykeycap2 row550 col1325"
+  },
+  {
+   "label": "Down",
+   "row": 550,
+   "col": 1425,
+   "w": 100,
+   "cls": "mykeycap2 row550 col1425"
+  },
+  {
+   "label": "Right",
+   "row": 550,
+   "col": 1525,
+   "w": 100,
+   "cls": "mykeycap2 row550 col1525"
+  },
+  {
+   "label": "F13",
+   "row": 625,
+   "col": 550,
+   "w": 300,
+   "cls": "mykeycap1 w300 space row625 col550 keylarger150"
+  },
+  {
+   "label": "F14",
+   "row": 625,
+   "col": 700,
+   "w": 300,
+   "cls": "mykeycap1 w300 space row625 col700 keylarger150"
+  },
+  {
+   "label": "F15",
+   "row": 700,
+   "col": 450,
+   "w": 450,
+   "cls": "mykeycap1 w450 space row700 col450 keylarger150"
+  },
+  {
+   "label": "F16",
+   "row": 700,
+   "col": 725,
+   "w": 450,
+   "cls": "mykeycap1 w450 space row700 col725 keylarger150"
+  }
+ ],
+ "row_index": {
+  "0": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "125": [
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "225": [
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   55
+  ],
+  "325": [
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   56,
+   57
+  ],
+  "425": [
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   71
+  ],
+  "450": [
+   70
+  ],
+  "525": [
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78
+  ],
+  "550": [
+   79,
+   80,
+   81
+  ],
+  "625": [
+   82,
+   83
+  ],
+  "700": [
+   84,
+   85
+  ]
+ },
+ "ledmap": [
+  {
+   "id": 0,
+   "value": "17",
+   "title": "右下角灯，功能开启时显示此颜色，未开启时显示灯效",
+   "label": "Caps轴灯"
+  },
+  {
+   "id": 1,
+   "value": "17",
+   "title": "右上角轴灯，功能开启时显示此颜色，未开启时显示灯效",
+   "label": "右上角轴灯"
+  },
+  {
+   "id": 2,
+   "value": "17",
+   "title": "所有的底灯，功能开启时显示此颜色，未开启时显示灯效",
+   "label": "所有底灯"
+  },
+  {
+   "id": 3,
+   "value": "17",
+   "title": "右下角指示条，功能开启时显示此颜色，未开启时显示灯效",
+   "label": "右下角指示"
+  }
+ ]
+}

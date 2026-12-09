@@ -1,0 +1,57 @@
+# ---- 隐私 / 密钥（绝不入库）----
+settings.ini
+settings.ini.bak
+data/config.json
+error.log
+*.log
+
+# ---- 第三方数据（无开源许可，禁止再分发）----
+# 和风天气城市列表：官方仓库未附许可证，EULA 2.4.4 禁止再分发。
+# 用 python tools/fetch_city_list.py 自行下载。
+assets/weather/China-City-List-latest.csv
+
+# 上游遗留的未被引用素材（文件名带前导点，在部分系统上会被当作隐藏文件）
+assets/weather/..png
+assets/weather/.2.png
+assets/weather/%.png
+
+# ---- 构建产物 ----
+build/
+dist/
+*.spec.bak
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# ---- 本地参考与临时文件 ----
+# ref/ 含第三方固件源码（MIT / GPL-3.0 / 无许可证混合），不随本仓库分发；
+# 来源与许可见 THIRD_PARTY_NOTICES.md。
+ref/
+_tmp_*.py
+*.tmp
+*.bak
+~$*
+
+# ---- 本地测试数据 ----
+*.uf2
+*.hex
+*.bin
+
+# 注意：data/config.json（用户改键规则）已在顶部按隐私排除，
+# 这里不要用 !data/*.json 重新纳入。
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 环境 ----
+.venv/
+venv/
+env/
+.env
+.env.*

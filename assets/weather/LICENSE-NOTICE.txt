@@ -1,0 +1,67 @@
+本目录（assets/weather/）中的部分素材来自第三方开源项目，许可如下。
+
+======================================================================
+UpdateWeather（天气图标 / 数字图片 / 装饰图 / 中文天气名图片）
+======================================================================
+
+来源：https://github.com/HellSakura/UpdateWeather
+
+MIT License
+
+Copyright (c) 2023 HellSakura
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+缝合像素字体 / Fusion Pixel Font
+======================================================================
+
+文件：fusion-pixel-10px-monospaced-zh_hans.ttf
+      fusion-pixel-12px-monospaced-zh_hans.ttf
+
+来源：https://github.com/TakWolf/fusion-pixel-font
+许可：SIL Open Font License 1.1 —— 全文见同目录 LICENSE-OFL.txt
+
+======================================================================
+和风天气图标 / QWeather Icons（图标设计）
+======================================================================
+
+上述天气图标（100.jpg … 515.jpg）的图标设计源自：
+
+  和风天气图标（QWeather Icons）
+  https://icons.qweather.com/  ·  https://github.com/qwd/Icons
+  版权所有 © QWeather
+
+  项目代码：MIT
+  图标设计：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh）
+
+本项目未修改图标内容，仅按墨水屏单色屏要求转换为灰度显示。
+
+======================================================================
+不随仓库分发的文件
+======================================================================
+
+China-City-List-latest.csv（和风天气城市列表）
+
+  来源：https://github.com/qwd/LocationList
+  该仓库未附带开源许可证，且和风天气开发者许可协议第 2.4.4 条
+  禁止向第三方再分发许可服务的全部或部分，故不入库。
+  获取方式：python tools/fetch_city_list.py
+
+详见仓库根目录 THIRD_PARTY_NOTICES.md。

@@ -1,0 +1,26 @@
+; HW-75 Studio 本地配置模板
+; 复制为 settings.ini 后填入自己的密钥。
+; settings.ini 已被 .gitignore 排除，不会进入版本库。
+;
+; ⚠ 切勿把真实 API Key 提交到公开仓库。
+
+[weather]
+; 和风天气（QWeather）API Key —— 在 https://dev.qweather.com 控制台创建
+key =
+; 城市 Location ID（可用软件内「城市搜索」查询）
+location =
+city_name =
+
+[mimo]
+; 小米 MiMo 大模型 API Key（sk- 按量付费 / tp- Token Plan）
+key =
+
+[eink]
+; 旋钮翻页：每格角度（度）
+flip_step = 30
+; 旋钮翻页：反转方向（0 否 / 1 是）
+flip_invert = 0
+; 换页推送前自动清屏 4 次（0 关闭 / 1 开启）
+clean_before_push = 1
+; 墨水屏页面列表（JSON，由软件维护）
+pages = [{"id": "dashboard", "kind": "dashboard", "name": "仪表盘"}, {"id": "mimo", "kind": "mimo", "name": "大模型用量"}, {"id": "forecast", "kind": "forecast", "name": "未来天气"}]

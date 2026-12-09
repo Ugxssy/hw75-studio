@@ -1,0 +1,16 @@
+# HW-75 Studio 依赖
+# 安装：pip install -r requirements.txt
+
+# HID 通信（Dynamic 扩展模块 usb_comm 协议）
+hidapi>=0.14.0
+
+# 墨水屏图像渲染
+pillow>=9.0.0
+
+# 仪表盘硬件信息区（CPU/内存）；缺失时该区留空，不影响其它功能
+psutil>=5.9.0
+
+# 说明：
+#   tkinter 为 Python 标准库，Windows 官方安装包自带，无需 pip 安装。
+#   打包 exe 另需 pyinstaller（仅开发者需要）：
+#     pip install pyinstaller
