@@ -1,0 +1,106 @@
+name: Bug 报告
+description: 软件运行异常、界面报错、设备通信失败等
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢提交 Bug 报告。请尽量填写完整，能大幅缩短定位时间。
+
+        > **请勿**在此粘贴 API Key、Token 或含个人路径的日志。
+
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      description: 界面右上角可见
+      placeholder: "1.17.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统
+      options:
+        - Windows 11
+        - Windows 10
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: firmware
+    attributes:
+      label: 键盘固件类型与版本
+      description: YDKB / ZMK，以及 Dynamic 模块固件版本
+      placeholder: "YDKB 键盘固件 + ZMK Dynamic 模块"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及哪个功能
+      multiple: true
+      options:
+        - 设备总览
+        - 按键测试
+        - 改键与宏
+        - 配列编辑（图形键盘）
+        - 固件助手
+        - 墨水屏（仪表盘 / 三屏 / 旋钮翻页）
+        - Dynamic 模块（旋钮 / 电机 / RGB）
+        - 托盘 / 启动
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 从打开软件开始，一步一步写
+      placeholder: |
+        1. 打开软件，进入「墨水屏」页
+        2. 点击「刷新当前屏」
+        3. 报错弹出
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+      placeholder: 墨水屏应显示仪表盘
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+      description: 附上截图或 error.log 片段（先删掉 API Key 与个人路径）
+      placeholder: |
+        报错信息：xxx
+        日志片段：xxx
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 是否稳定复现、换过 USB 口 / 数据线是否改善等
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认事项
+      options:
+        - label: 我已搜索过现有 Issue，确认不是重复问题
+          required: true
+        - label: 我确认以上内容不含 API Key、Token 等敏感信息
+          required: true

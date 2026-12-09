@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞
+    url: https://github.com/Ugxssy/hw75-studio/security/advisories/new
+    about: 发现安全漏洞请走私密通道，不要公开提交 Issue。

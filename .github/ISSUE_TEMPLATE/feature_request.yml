@@ -1,0 +1,61 @@
+name: 功能建议
+description: 新功能、改进想法、体验优化
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出想法。请先描述「你想解决什么问题」，而不只是「你想要什么功能」。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的场景 / 问题
+      description: 现在是怎么用的？哪里不顺手？
+      placeholder: 每次想看大模型用量都要切到浏览器查，很麻烦。
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 你期望的方案
+      description: 希望的交互、效果、入口位置
+      placeholder: 希望在墨水屏第 2 屏直接显示剩余额度。
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 你考虑过的替代方案
+      placeholder: 也可以用系统托盘气泡，但不如墨水屏直观。
+    validations:
+      required: false
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 涉及范围
+      multiple: true
+      options:
+        - 设备总览
+        - 按键测试
+        - 改键与宏
+        - 配列编辑（图形键盘）
+        - 固件助手
+        - 墨水屏
+        - Dynamic 模块
+        - 界面 / 交互
+        - 文档
+        - 其他
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 参考的同类软件、截图、优先级等
+    validations:
+      required: false

@@ -1,0 +1,33 @@
+name: 问题咨询
+description: 使用方法、硬件兼容、固件刷写等疑问
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        使用上的疑问都可以问。如果遇到的是明确的报错，请改用「Bug 报告」模板。
+
+  - type: textarea
+    id: question
+    attributes:
+      label: 你的问题
+      placeholder: 瀚文75 的 Dynamic 模块可以单独刷固件吗？
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 背景信息
+      description: 你已经尝试过什么？键盘 / 模块固件版本？
+      placeholder: 我在 ZMK 配置里没找到 Dynamic 模块的刷写入口。
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本（如相关）
+      placeholder: "1.17.0"
+    validations:
+      required: false
